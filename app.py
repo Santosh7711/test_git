@@ -8,4 +8,4 @@ print("Total:", total)                      # show the total
 print("Average:", average)                  # show the average
 for n in numbers:                           # loop over each number
     print("Number:", n)                     # print each number
-print("Done by feature A")                   # last line
+print("Done by feature B")                   # last line
